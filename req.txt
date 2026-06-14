@@ -1,0 +1,42 @@
+fastapi
+uvicorn[standard]
+
+# Base de Datos (Async Postgres)
+sqlalchemy
+asyncpg
+alembic
+
+# Seguridad (Actualizado y Seguro)
+bcrypt
+PyJWT[crypto]
+
+# Validación y DTOs
+pydantic
+pydantic[email]
+
+# Clientes y Comunicación
+httpx
+sse-starlette
+redis
+pybreaker
+requests
+
+# Almacenamiento (SeaweedFS via S3 API)
+boto3
+python-multipart
+
+# Utils & Observabilidad locales
+python-dotenv
+loguru
+
+# Testing
+pytest
+pytest-asyncio
+
+# --- NUEVO: Procesamiento y Defensa de PDFs ---
+PyMuPDF     # El rey de la velocidad para text extraction y paginación
+pdfplumber   # Para inspección de objetos (Detección de imágenes/OCR Check)
+pdf2image
+Pillow
+
+openai

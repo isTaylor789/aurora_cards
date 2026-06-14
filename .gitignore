@@ -1,0 +1,9 @@
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.env
+documentation/
+src/deepseek-api-documentation
+logs/
